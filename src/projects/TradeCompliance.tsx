@@ -5,17 +5,17 @@ import type { ProjectComponent } from '../types/project';
 const TradeCompliance: ProjectComponent = () => {
   const projectData = {
     title: 'Trade Compliance',
-    description: 'Assigns HS codes to products and generates landed cost and shippability verdicts for supported markets. Currently covers UK to US, with the EU next. Every quote is reproducible and cites the rule it used.',
-    technologies: ['Python', 'HS Classification', 'Vector Search', 'FTS5', 'LLMs', 'scikit-learn', 'Tariff Data'],
+    description: 'Compliance engine for cross-border retail. From a product description it derives the HS code and each destination\'s national tariff code, then works out whether the product can ship, which restrictions and prohibitions apply, and the duty, tax, excise, fees and landed cost of an order. Models only read product text; every charge, restriction and verdict comes from dated, deterministic rules, so a quote is reproducible and cites the rule behind each charge.',
+    technologies: ['Python', 'FastAPI', 'Dagster', 'HS Classification', 'Vector Search', 'FTS5', 'LLMs', 'scikit-learn', 'Tariff Data'],
     status: 'production' as const,
     demoUrl: '',
     githubUrl: '',
     features: [
-      'Classifies products to HS6 and national tariff codes',
-      'Uses 189k real US customs rulings and 6k UK rulings as precedent',
-      'Scores 80.9% HS6 accuracy on retail product text',
-      'Attaches a calibrated confidence score to every classification',
-      'Computes duty, excise and consumption tax from dated tariff tables'
+      'Covers nine markets: US, UK, EU, Saudi Arabia, UAE, Australia, Switzerland, Norway and Nigeria',
+      'HS6 classifier outperforms Zonos by 5 percentage points of accuracy on a US retail catalog benchmark',
+      'Quotes an order in under a second with no model in the loop, citing the rule behind every charge',
+      'Distills each country\'s tariff and regulatory data into rules keyed on HS code ranges, refreshed by scheduled pipelines and released only after human review',
+      'Charges that cannot be computed are returned with the reason, never dropped or set to zero'
     ],
     challenges: [
     ],
@@ -32,7 +32,6 @@ const TradeCompliance: ProjectComponent = () => {
         <div>
           <h1 className="text-3xl font-bold text-slate-800 mb-2">{projectData.title}</h1>
           <p className="text-lg text-slate-600">{projectData.description}</p>
-          <p className="text-sm italic text-slate-500 mt-2">Proprietary system. Built and maintained in production.</p>
         </div>
         <div className="flex items-center gap-3">
           <span className={`px-3 py-1 rounded-full text-sm font-medium ${
@@ -61,7 +60,7 @@ const TradeCompliance: ProjectComponent = () => {
         className="flex items-center gap-2 px-4 py-2 border border-slate-300 text-slate-400 rounded-lg cursor-not-allowed opacity-60"
         >
         <Github size={16} />
-        No Source
+        Closed Source
         </button>
     </div>
 
@@ -115,6 +114,6 @@ const TradeCompliance: ProjectComponent = () => {
 
 // Add required static properties
 TradeCompliance.title = 'Trade Compliance';
-TradeCompliance.description = 'HS codes and landed cost';
+TradeCompliance.description = 'Classification, duties and landed cost';
 
 export default TradeCompliance;

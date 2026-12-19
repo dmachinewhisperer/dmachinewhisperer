@@ -5,17 +5,17 @@ import type { ProjectComponent } from '../types/project';
 const DataEngine: ProjectComponent = () => {
   const projectData = {
     title: 'Data Engine',
-    description: 'Large-scale data sourcing and enrichment engine for a UK online retailer. It discovers products across vendor websites, tracks price and stock changes, and enriches new products with clean titles, categories and SEO copy.',
-    technologies: ['Python', 'asyncio', 'Redis Streams', 'Web Scraping', 'LLMs', 'OpenTelemetry', 'Docker'],
+    description: 'Large-scale data sourcing and enrichment engine for a UK online retailer. It discovers and scrapes products across vendor websites, tracks price and stock changes, and enriches new products with clean titles, categories and SEO copy. Its product data powers the retailer\'s live storefront.',
+    technologies: ['Python', 'asyncio', 'PostgreSQL', 'Web Scraping', 'LLMs', 'OpenTelemetry', 'Docker'],
     status: 'production' as const,
-    demoUrl: '',
+    demoUrl: 'https://mcgrocer.com/',
     githubUrl: '',
     features: [
-      'Handles 600k+ products across 28 retail vendors',
-      'Built on Python asyncio in a microservices architecture',
-      'Fetches through vendor APIs, TLS-fingerprint impersonation or a headless browser depending on the site',
-      'Survives vendor outages with per-vendor circuit breakers and retry queues',
-      'Enriches product data with LLMs using constrained generation'
+      'Scales to 600k+ products across 40+ retail vendors',
+      'Tiered fetching infrastructure (mobile and web product APIs, server-rendered HTML, TLS impersonation, browser rendering), routing each vendor to the cheapest tier that works',
+      'Distributed workers on a Postgres-backed job queue, with leased jobs and idempotent hand-offs between stages',
+      'Survives vendor outages with per-vendor circuit breakers, delayed retries and dead-letter handling',
+      'Hybrid freshness: scheduled crawls plus real-time lookups, so data stays current at low cost'
     ],
     challenges: [
     ],
@@ -32,7 +32,6 @@ const DataEngine: ProjectComponent = () => {
         <div>
           <h1 className="text-3xl font-bold text-slate-800 mb-2">{projectData.title}</h1>
           <p className="text-lg text-slate-600">{projectData.description}</p>
-          <p className="text-sm italic text-slate-500 mt-2">Proprietary system. Built and maintained in production.</p>
         </div>
         <div className="flex items-center gap-3">
           <span className={`px-3 py-1 rounded-full text-sm font-medium ${
@@ -47,21 +46,23 @@ const DataEngine: ProjectComponent = () => {
         </div>
       </div>
 
-      {/* Action Buttons (proprietary system: no demo or source available) */}
+      {/* Action Buttons (the storefront is public; the source is proprietary) */}
     <div className="flex gap-4">
-        <button
-        disabled
-        className="flex items-center gap-2 px-4 py-2 bg-blue-300 text-white rounded-lg cursor-not-allowed opacity-60"
+        <a
+        href={projectData.demoUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200"
         >
         <ExternalLink size={16} />
-        No Demo
-        </button>
+        Live Storefront
+        </a>
         <button
         disabled
         className="flex items-center gap-2 px-4 py-2 border border-slate-300 text-slate-400 rounded-lg cursor-not-allowed opacity-60"
         >
         <Github size={16} />
-        No Source
+        Closed Source
         </button>
     </div>
 
