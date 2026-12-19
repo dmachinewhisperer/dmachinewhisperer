@@ -7,6 +7,7 @@
 import DataEngine from './DataEngine';
 import TradeCompliance from './TradeCompliance';
 import uCoreOS from './uCoreOS'
+import Omnitool from './Omnitool';
 import YOLO11Cam from './YOLO11Cam';
 import CtcController from './CtcController';
 import EnergyUsageProfiler from './EnergyUsageProfiler';
@@ -27,6 +28,7 @@ import NGScout from './NGScout';
 // This makes it easy to add new projects - just import above and add to this object
 export const projects = {
   'ucore-os': uCoreOS,
+  'omnitool': Omnitool,
   'data-engine': DataEngine,
   'trade-compliance': TradeCompliance,
 
