@@ -6,6 +6,7 @@
 
 import DataEngine from './DataEngine';
 import TradeCompliance from './TradeCompliance';
+import Models from './Models';
 import uCoreOS from './uCoreOS'
 import Omnitool from './Omnitool';
 import YOLO11Cam from './YOLO11Cam';
@@ -31,6 +32,7 @@ export const projects = {
   'omnitool': Omnitool,
   'data-engine': DataEngine,
   'trade-compliance': TradeCompliance,
+  'models': Models,
 
   'ng-scout': NGScout,
   'talking-papers': TalkingPapers,
