@@ -7,7 +7,7 @@ const Omnitool: ProjectComponent = () => {
     title: 'Omnitool',
     description: 'File processing web app that carries out everyday file workflows end to end. Users upload files and describe the job in plain words, such as converting a PDF to Word and then extracting page 2 as an image. Jobs that need several steps are executed by an AI agent working in an isolated sandbox.',
     technologies: ['Go', 'React', 'TypeScript', 'SQLite', 'Docker', 'AI Agents', 'Sandboxing'],
-    status: 'in-progress' as const,
+    status: 'production' as const,
     demoUrl: 'https://omni.tooling.com.ng',
     githubUrl: '',
     features: [
