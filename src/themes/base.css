@@ -96,3 +96,21 @@
   .pf-link-handle { grid-column: 1; }
   .pf-links svg { grid-column: 2; grid-row: 1 / span 2; }
 }
+
+.pf-video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+
+/* Project header: the status badge sits on the title's line, and the description runs the full width below. */
+.pf-detail > .space-y-8 > div:first-child { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: center; }
+.pf-detail > .space-y-8 > div:first-child > div:first-child { display: contents; }
+.pf-detail > .space-y-8 > div:first-child h1 { grid-column: 1; grid-row: 1; }
+.pf-detail > .space-y-8 > div:first-child p { grid-column: 1 / -1; grid-row: 2; }
+.pf-detail > .space-y-8 > div:first-child > :last-child { grid-column: 2; grid-row: 1; margin-bottom: 0.75rem; }
+
+/* Link lists, such as published models: name and a one-line description per row. */
+.pf-links-list h3 { padding-top: 1.25rem; border-top: 1px solid var(--ink); }
+.pf-links-list ul { margin-top: 0.75rem; }
+.pf-links-list li > a, .pf-links-list li > div { display: block; padding: 0.85rem 0; border-bottom: 1px solid var(--line); transition: color 0.15s; }
+.pf-links-list a:hover .pf-links-name { color: var(--accent); }
+.pf-links-name { display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 500; color: var(--ink); overflow-wrap: anywhere; }
+.pf-links-name svg { opacity: 0.55; flex: none; }
+.pf-links-desc { display: block; color: var(--ink-2); font-size: 0.95rem; margin-top: 0.15rem; }

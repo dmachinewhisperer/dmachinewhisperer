@@ -4,7 +4,7 @@ import type { ProjectComponent } from '../types/project';
 
 const DataEngine: ProjectComponent = () => {
   const projectData = {
-    title: 'Data Engine',
+    title: 'McGrocer Product Engine',
     description: 'Large-scale data sourcing and enrichment engine for a UK online retailer. It discovers and scrapes products across vendor websites, tracks price and stock changes, and enriches new products with clean titles, categories and SEO copy. Its product data powers the retailer\'s live storefront.',
     technologies: ['Python', 'asyncio', 'PostgreSQL', 'Web Scraping', 'LLMs', 'OpenTelemetry', 'Docker'],
     status: 'production' as const,
@@ -115,7 +115,7 @@ const DataEngine: ProjectComponent = () => {
 };
 
 // Add required static properties
-DataEngine.title = 'Data Engine';
+DataEngine.title = 'McGrocer Product Engine';
 DataEngine.description = 'Retail data sourcing at scale';
 
 export default DataEngine;

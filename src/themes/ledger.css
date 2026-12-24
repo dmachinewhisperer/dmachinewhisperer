@@ -4,7 +4,7 @@
   --accent: #1f4a7a; --accent-ink: #fbf9f4; --ok: #3d6b4a;
   --display: 'Newsreader Variable', Georgia, serif; --display-weight: 500; --display-tracking: -0.015em;
   --body: 'IBM Plex Sans', system-ui, sans-serif; --mono: 'IBM Plex Sans', system-ui, sans-serif;
-  --radius: 3px; --chip-radius: 3px; --max: 1040px;
+  --radius: 3px; --chip-radius: 3px; --max: 1240px;
 }
 [data-theme='ledger'] .pf-label { font-family: var(--body); letter-spacing: 0.12em; }
 [data-theme='ledger'] .pf-top { border-bottom: 1px solid var(--line); }
@@ -27,7 +27,7 @@
 [data-theme='ledger'] .pf-list li:not(:last-child)::after { content: '·'; margin-left: 1.25rem; color: var(--ink-3); }
 [data-theme='ledger'] .pf-list { gap: 0.4rem 1.25rem; font-size: 1.02rem; }
 
-[data-theme='ledger'] .pf-dir { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 4rem; padding-top: 3rem; align-items: start; }
+[data-theme='ledger'] .pf-dir { display: grid; grid-template-columns: 21rem minmax(0, 1fr); gap: 4rem; padding-top: 3rem; align-items: start; }
 [data-theme='ledger'] .pf-index { position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow-y: auto; overscroll-behavior: contain; padding-right: 0.5rem; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 [data-theme='ledger'] .pf-index button { border-radius: 0; border-top: 1px solid var(--line); padding: 0.85rem 0.25rem; }
 [data-theme='ledger'] .pf-index button:hover, [data-theme='ledger'] .pf-index button[aria-current='true'] { background: transparent; }

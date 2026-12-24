@@ -22,8 +22,8 @@ const skills = [
 ];
 
 const facts = [
-  { label: 'Projects', value: '20+' },
-  { label: 'Years of experience', value: '4+' },
+  { label: 'Projects', value: '10+' },
+  { label: 'Years of experience', value: '5+' },
   { label: 'Academic publications', value: '2' },
 ];
 

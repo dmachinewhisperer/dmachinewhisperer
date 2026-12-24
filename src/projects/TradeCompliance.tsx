@@ -4,7 +4,7 @@ import type { ProjectComponent } from '../types/project';
 
 const TradeCompliance: ProjectComponent = () => {
   const projectData = {
-    title: 'Trade Compliance',
+    title: 'McGrocer Trade Compliance',
     description: 'Compliance engine for cross-border retail. From a product description it derives the HS code and each destination\'s national tariff code, then works out whether the product can ship, which restrictions and prohibitions apply, and the duty, tax, excise, fees and landed cost of an order. Models only read product text; every charge, restriction and verdict comes from dated, deterministic rules, so a quote is reproducible and cites the rule behind each charge.',
     technologies: ['Python', 'FastAPI', 'Dagster', 'HS Classification', 'Vector Search', 'FTS5', 'LLMs', 'scikit-learn', 'Tariff Data'],
     status: 'production' as const,
@@ -113,7 +113,7 @@ const TradeCompliance: ProjectComponent = () => {
 };
 
 // Add required static properties
-TradeCompliance.title = 'Trade Compliance';
+TradeCompliance.title = 'McGrocer Trade Compliance';
 TradeCompliance.description = 'Classification, duties and landed cost';
 
 export default TradeCompliance;
