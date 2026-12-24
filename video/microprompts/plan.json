@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "name": "Micro Prompts",
+    "link": "github.com/dmachinewhisperer/micro-prompts",
+    "intro": "LLM prompts from a <b>microcontroller</b>.",
+    "outro": "A C library for ESP-IDF and <b>Arduino</b>.",
+    "ground": "#eef1ee",
+    "deep": "#121a16",
+    "accent": "#2f7d5b",
+    "logo": ""
+  },
+  "apps": {
+    "qemu": {
+      "name": "ESP32 in QEMU",
+      "url": "serial console",
+      "pill": "#2f7d5b",
+      "bar": "#e6ece8",
+      "from": -60
+    }
+  },
+  "scenes": [
+    {
+      "clip": "mp-boot",
+      "app": "qemu",
+      "duration": 10.37,
+      "caption": "The firmware boots on an emulated ESP32",
+      "covers": [],
+      "moves": []
+    },
+    {
+      "clip": "mp-chat",
+      "app": "qemu",
+      "duration": 20.77,
+      "caption": "Each message goes from the chip to the model",
+      "covers": [],
+      "moves": []
+    }
+  ]
+}

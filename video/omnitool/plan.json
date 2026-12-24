@@ -1,0 +1,37 @@
+{
+  "brand": {
+    "name": "Omnitool",
+    "link": "omni.tooling.com.ng",
+    "intro": "File tools that <b>work together</b>.",
+    "outro": "Describe the job. <b>Get the files.</b>",
+    "ground": "#f4efe8",
+    "deep": "#1d1b17",
+    "accent": "#c2451e",
+    "logo": ""
+  },
+  "apps": {
+    "omnitool": { "name": "", "url": "omni.tooling.com.ng", "pill": "#c2451e", "bar": "#efe9df", "from": 0 }
+  },
+  "scenes": [
+    { "clip": "omni-home", "app": "omnitool", "duration": 5.25, "caption": "Every file tool in one place",
+      "covers": [],
+      "moves": [{ "at": 2.6, "scale": 1.45, "x": 800, "y": 330, "over": 0.8 }] },
+    { "clip": "omni-flow", "app": "omnitool", "duration": 19.55, "caption": "Describe a job with several steps",
+      "covers": [],
+      "moves": [
+        { "at": 0.3, "scale": 1.7, "x": 800, "y": 900, "over": 0.8 },
+        { "at": 7.2, "scale": 1, "over": 0.7 },
+        { "at": 15.6, "scale": 1.45, "x": 800, "y": 520, "over": 0.9 }
+      ] },
+    { "clip": "omni-image", "app": "omnitool", "duration": 3.1, "caption": "Page 2 comes back as an image",
+      "covers": [],
+      "moves": [{ "at": 0.1, "scale": 2.25, "x": 350, "y": 330, "over": 0.9 }] },
+    { "clip": "omni-tool", "app": "omnitool", "duration": 8.85, "caption": "Or run a single tool",
+      "covers": [],
+      "moves": [
+        { "at": 0.2, "scale": 1.4, "x": 800, "y": 480, "over": 0.8 },
+        { "at": 2.0, "scale": 1, "over": 0.6 },
+        { "at": 5.8, "scale": 1.6, "x": 800, "y": 260, "over": 0.8 }
+      ] }
+  ]
+}

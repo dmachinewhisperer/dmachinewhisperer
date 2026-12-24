@@ -1,0 +1,241 @@
+{
+  "brand": {
+    "name": "Kanta",
+    "link": "kanta.tooling.com.ng",
+    "intro": "One inventory. <b>Every sales channel.</b>",
+    "outro": "Sell everywhere. <b>Count once.</b>",
+    "ground": "#eef4f1",
+    "deep": "#0f3d33",
+    "accent": "#14705c",
+    "logo": "<svg viewBox=\"0 0 24 24\" fill=\"#14705c\"><path d=\"M3 4h18l1.5 6h-21z\"/><path d=\"M4 12h16v8h-3v-5H7v5H4z\"/></svg>"
+  },
+  "apps": {
+    "kanta": {
+      "name": "Kanta",
+      "url": "kanta.tooling.com.ng",
+      "pill": "#14705c",
+      "bar": "#e6f2ed",
+      "from": -60
+    },
+    "chowdeck": {
+      "name": "Chowdeck",
+      "url": "app.chowdeck.com",
+      "pill": "#1f2937",
+      "bar": "#f1f1ef",
+      "from": 60
+    }
+  },
+  "scenes": [
+    {
+      "clip": "chow-export",
+      "app": "chowdeck",
+      "duration": 5.9,
+      "caption": "Export your menu from Chowdeck",
+      "covers": [
+        {
+          "x": 1296,
+          "y": 14,
+          "w": 214,
+          "h": 60,
+          "color": "#ffffff"
+        }
+      ],
+      "moves": [
+        {
+          "at": 0.3,
+          "scale": 1.7,
+          "x": 1250,
+          "y": 170,
+          "over": 0.8
+        },
+        {
+          "at": 1.9,
+          "scale": 1.45,
+          "x": 800,
+          "y": 300,
+          "over": 0.7
+        }
+      ]
+    },
+    {
+      "clip": "kanta-link",
+      "app": "kanta",
+      "duration": 15.8,
+      "caption": "Kanta links every item and sets the stock",
+      "covers": [
+        {
+          "x": 0,
+          "y": 920,
+          "w": 192,
+          "h": 80,
+          "color": "#ffffff"
+        }
+      ],
+      "moves": [
+        {
+          "at": 0.4,
+          "scale": 1.8,
+          "x": 800,
+          "y": 540,
+          "over": 0.8
+        },
+        {
+          "at": 5.4,
+          "scale": 1,
+          "over": 0.7
+        },
+        {
+          "at": 10.6,
+          "scale": 1.45,
+          "x": 700,
+          "y": 640,
+          "over": 0.9
+        }
+      ]
+    },
+    {
+      "clip": "chow-instock",
+      "app": "chowdeck",
+      "duration": 4.1,
+      "caption": "Chowdeck: every item back in stock",
+      "covers": [
+        {
+          "x": 1296,
+          "y": 14,
+          "w": 214,
+          "h": 60,
+          "color": "#ffffff"
+        }
+      ],
+      "moves": [
+        {
+          "at": 0.2,
+          "scale": 1.75,
+          "x": 1150,
+          "y": 290,
+          "over": 0.8
+        }
+      ]
+    },
+    {
+      "clip": "kanta-price",
+      "app": "kanta",
+      "duration": 8.85,
+      "caption": "Change a price in Kanta",
+      "covers": [
+        {
+          "x": 0,
+          "y": 920,
+          "w": 192,
+          "h": 80,
+          "color": "#ffffff"
+        }
+      ],
+      "moves": [
+        {
+          "at": 0.4,
+          "scale": 1.8,
+          "x": 800,
+          "y": 540,
+          "over": 0.8
+        },
+        {
+          "at": 3.6,
+          "scale": 1,
+          "over": 0.6
+        },
+        {
+          "at": 5.2,
+          "scale": 1.5,
+          "x": 760,
+          "y": 400,
+          "over": 0.8
+        }
+      ]
+    },
+    {
+      "clip": "chow-price",
+      "app": "chowdeck",
+      "duration": 3.25,
+      "caption": "Chowdeck shows the new price",
+      "covers": [
+        {
+          "x": 1296,
+          "y": 14,
+          "w": 214,
+          "h": 60,
+          "color": "#ffffff"
+        }
+      ],
+      "moves": [
+        {
+          "at": 0.15,
+          "scale": 2.1,
+          "x": 1150,
+          "y": 230,
+          "over": 0.8
+        }
+      ]
+    },
+    {
+      "clip": "kanta-soldout",
+      "app": "kanta",
+      "duration": 9.75,
+      "caption": "Mark a dish sold out",
+      "covers": [
+        {
+          "x": 0,
+          "y": 920,
+          "w": 192,
+          "h": 80,
+          "color": "#ffffff"
+        }
+      ],
+      "moves": [
+        {
+          "at": 0.4,
+          "scale": 1.8,
+          "x": 800,
+          "y": 540,
+          "over": 0.8
+        },
+        {
+          "at": 3.9,
+          "scale": 1,
+          "over": 0.6
+        },
+        {
+          "at": 6.0,
+          "scale": 1.5,
+          "x": 760,
+          "y": 400,
+          "over": 0.8
+        }
+      ]
+    },
+    {
+      "clip": "chow-soldout",
+      "app": "chowdeck",
+      "duration": 3.5,
+      "caption": "Chowdeck stops selling it",
+      "covers": [
+        {
+          "x": 1296,
+          "y": 14,
+          "w": 214,
+          "h": 60,
+          "color": "#ffffff"
+        }
+      ],
+      "moves": [
+        {
+          "at": 0.15,
+          "scale": 2.1,
+          "x": 1250,
+          "y": 340,
+          "over": 0.8
+        }
+      ]
+    }
+  ]
+}

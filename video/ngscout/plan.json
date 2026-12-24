@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "NGScout",
+    "link": "ngscout.tooling.com.ng",
+    "intro": "Nigerian job boards in <b>one search</b>.",
+    "outro": "Search on the web. <b>Alerts on Telegram.</b>",
+    "ground": "#f1ebe5",
+    "deep": "#2a1d17",
+    "accent": "#c4522a",
+    "logo": ""
+  },
+  "apps": {
+    "web": { "name": "NGScout", "url": "ngscout.tooling.com.ng", "pill": "#c4522a", "bar": "#f3ede7", "from": -60 },
+    "telegram": { "name": "Telegram", "url": "web.telegram.org · @ngscoutbot", "pill": "#2a8fd1", "bar": "#e9f3fa", "from": 60 }
+  },
+  "scenes": [
+    { "clip": "ng-search", "app": "web", "duration": 11.05, "caption": "Search every board at once",
+      "covers": [],
+      "moves": [
+        { "at": 0.2, "scale": 1.6, "x": 800, "y": 383, "over": 0.8 },
+        { "at": 3.3, "scale": 1, "over": 0.7 }
+      ] },
+    { "clip": "tg-search", "app": "telegram", "width": 900, "duration": 11.9, "caption": "Or ask the Telegram bot",
+      "covers": [],
+      "moves": [] },
+    { "clip": "tg-prompt", "app": "telegram", "width": 900, "duration": 8.05, "caption": "Save a preference for job alerts",
+      "covers": [],
+      "moves": [{ "at": 1.2, "scale": 1.25, "x": 450, "y": 900, "over": 0.8 }] }
+  ]
+}

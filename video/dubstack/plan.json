@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "name": "DubStack",
+    "link": "dubstack.tooling.com.ng",
+    "intro": "Dub a video <b>in the browser</b>.",
+    "outro": "Local speech models. <b>No uploads.</b>",
+    "ground": "#ecebf5",
+    "deep": "#1a1626",
+    "accent": "#7c5cf0",
+    "logo": ""
+  },
+  "apps": {
+    "dubstack": { "name": "DubStack", "url": "dubstack.tooling.com.ng", "pill": "#7c5cf0", "bar": "#efedf7", "from": -60 }
+  },
+  "scenes": [
+    { "clip": "dub-make", "app": "dubstack", "duration": 20.2, "caption": "Write a script and pick a voice",
+      "covers": [],
+      "moves": [
+        { "at": 0.5, "scale": 1.45, "x": 800, "y": 420, "over": 0.9 },
+        { "at": 11.5, "scale": 1, "over": 0.8 }
+      ] },
+    { "clip": "dub-play", "app": "dubstack", "duration": 13.05, "caption": "The dubbed video, made on this machine",
+      "covers": [],
+      "moves": [{ "at": 0.3, "scale": 1.6, "x": 1340, "y": 500, "over": 0.9 }] }
+  ]
+}

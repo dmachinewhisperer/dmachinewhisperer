@@ -1,0 +1,71 @@
+{
+  "brand": {
+    "name": "\u03bccore",
+    "link": "github.com/dmachinewhisperer/ucore",
+    "intro": "Jupyter notebooks for <b>microcontrollers</b>.",
+    "outro": "Add <b>%%ucore</b> and the cell runs on the board.",
+    "ground": "#f3efe9",
+    "deep": "#1d1a17",
+    "accent": "#d9661f",
+    "logo": ""
+  },
+  "apps": {
+    "lab": {
+      "name": "JupyterLab",
+      "url": "\u00b5core kernel \u00b7 ESP32 in QEMU",
+      "pill": "#d9661f",
+      "bar": "#f5f1ec",
+      "from": -60
+    }
+  },
+  "scenes": [
+    {
+      "clip": "uc-host",
+      "app": "lab",
+      "duration": 4.5,
+      "caption": "A plain cell runs on the host",
+      "covers": [],
+      "moves": [
+        {
+          "at": 0.1,
+          "scale": 1.6,
+          "x": 504,
+          "y": 270,
+          "over": 0.6
+        }
+      ]
+    },
+    {
+      "clip": "uc-device",
+      "app": "lab",
+      "duration": 3.9,
+      "caption": "A %%ucore cell runs on the ESP32",
+      "covers": [],
+      "moves": [
+        {
+          "at": 0.1,
+          "scale": 1.6,
+          "x": 504,
+          "y": 270,
+          "over": 0.6
+        }
+      ]
+    },
+    {
+      "clip": "uc-stream",
+      "app": "lab",
+      "duration": 6.45,
+      "caption": "Output streams back from the chip",
+      "covers": [],
+      "moves": [
+        {
+          "at": 0.1,
+          "scale": 1.6,
+          "x": 504,
+          "y": 270,
+          "over": 0.6
+        }
+      ]
+    }
+  ]
+}

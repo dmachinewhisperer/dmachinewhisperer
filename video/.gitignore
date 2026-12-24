@@ -1,0 +1,12 @@
+# Raw frames and anything downloaded while recording: large, and remade by each recording.
+*/frames/
+# Logins used while recording.
+.secrets/
+.home/
+# Made from the clips by compose.mjs and the render.
+*/film/index.html
+*/film/assets/stills/
+*/film/renders/
+*/film/.hyperframes/
+# Intermediate clips: remade from each recording.
+*/film/assets/clips/

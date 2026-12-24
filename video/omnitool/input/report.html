@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Harbour Lane Bakery: November report</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Georgia, serif; color: #1d1b17; }
+  .page { width: 210mm; height: 297mm; padding: 22mm 20mm; page-break-after: always; position: relative; }
+  .page:last-child { page-break-after: auto; }
+  .kicker { font: 600 10pt Helvetica, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #b3541e; }
+  h1 { font-size: 40pt; line-height: 1.05; margin-top: 10mm; font-weight: 500; }
+  h2 { font-size: 22pt; font-weight: 500; margin: 6mm 0 4mm; }
+  p { font-size: 11.5pt; line-height: 1.6; margin-top: 4mm; max-width: 150mm; }
+  .cover { background: #f3ede2; }
+  .cover .num { position: absolute; bottom: 22mm; left: 20mm; font: 10pt Helvetica, Arial, sans-serif; color: #6b655a; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8mm; font: 10.5pt Helvetica, Arial, sans-serif; }
+  th, td { text-align: left; padding: 2.6mm 0; border-bottom: 1px solid #ddd6c8; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .foot { position: absolute; bottom: 14mm; left: 20mm; right: 20mm; font: 9pt Helvetica, Arial, sans-serif; color: #8a8478; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <section class="page cover">
+    <div class="kicker">Monthly report</div>
+    <h1>Harbour Lane Bakery<br />November</h1>
+    <p>Sales, best sellers and stock for the month. Figures are in thousands of naira.</p>
+    <div class="num">Prepared 2 December</div>
+  </section>
+
+  <section class="page">
+    <div class="kicker">Sales</div>
+    <h2>Weekly sales</h2>
+    <svg viewBox="0 0 640 300" width="100%" role="img" aria-label="Weekly sales, weeks 1 to 4">
+      <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6b655a">
+        <line x1="40" y1="260" x2="620" y2="260" stroke="#ddd6c8" />
+        <line x1="40" y1="190" x2="620" y2="190" stroke="#eee8dc" />
+        <line x1="40" y1="120" x2="620" y2="120" stroke="#eee8dc" />
+        <line x1="40" y1="50" x2="620" y2="50" stroke="#eee8dc" />
+        <text x="32" y="264" text-anchor="end">0</text>
+        <text x="32" y="194" text-anchor="end">400</text>
+        <text x="32" y="124" text-anchor="end">800</text>
+        <text x="32" y="54" text-anchor="end">1,200</text>
+      </g>
+      <g fill="#b3541e">
+        <path d="M80 260 V146 a4 4 0 0 1 4 -4 h88 a4 4 0 0 1 4 4 V260 z" />
+        <path d="M225 260 V128 a4 4 0 0 1 4 -4 h88 a4 4 0 0 1 4 4 V260 z" />
+        <path d="M370 260 V102 a4 4 0 0 1 4 -4 h88 a4 4 0 0 1 4 4 V260 z" />
+        <path d="M515 260 V66 a4 4 0 0 1 4 -4 h88 a4 4 0 0 1 4 4 V260 z" />
+      </g>
+      <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1d1b17" text-anchor="middle">
+        <text x="128" y="134">675</text><text x="273" y="116">780</text><text x="418" y="90">930</text><text x="563" y="54">1,130</text>
+        <text x="128" y="282" fill="#6b655a">Week 1</text><text x="273" y="282" fill="#6b655a">Week 2</text><text x="418" y="282" fill="#6b655a">Week 3</text><text x="563" y="282" fill="#6b655a">Week 4</text>
+      </g>
+    </svg>
+    <p>Sales rose every week and reached 1,130 in the last week of the month, when orders for the holidays began.</p>
+    <table>
+      <tr><th>Best sellers</th><th class="n">Sold</th><th class="n">Sales</th></tr>
+      <tr><td>Sourdough loaf</td><td class="n">640</td><td class="n">1,152</td></tr>
+      <tr><td>Meat pie</td><td class="n">910</td><td class="n">819</td></tr>
+      <tr><td>Chin chin, 500 g</td><td class="n">380</td><td class="n">684</td></tr>
+      <tr><td>Banana bread</td><td class="n">295</td><td class="n">531</td></tr>
+    </table>
+    <div class="foot"><span>Harbour Lane Bakery</span><span>2</span></div>
+  </section>
+
+  <section class="page">
+    <div class="kicker">Stock</div>
+    <h2>For December</h2>
+    <p>Flour and butter run low first in December. Order both by the 10th.</p>
+    <table>
+      <tr><th>Item</th><th class="n">On hand</th><th class="n">Weeks left</th></tr>
+      <tr><td>Flour, 50 kg bags</td><td class="n">14</td><td class="n">2</td></tr>
+      <tr><td>Butter, 5 kg blocks</td><td class="n">9</td><td class="n">2</td></tr>
+      <tr><td>Sugar, 25 kg bags</td><td class="n">11</td><td class="n">4</td></tr>
+      <tr><td>Eggs, crates</td><td class="n">40</td><td class="n">3</td></tr>
+    </table>
+    <div class="foot"><span>Harbour Lane Bakery</span><span>3</span></div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "name": "Talking Papers",
+    "link": "papers.tooling.com.ng",
+    "intro": "Old Nigerian newspapers you can <b>talk to</b>.",
+    "outro": "Search the archive. <b>Ask the page.</b>",
+    "ground": "#f4efe4",
+    "deep": "#2b2418",
+    "accent": "#a8841c",
+    "logo": ""
+  },
+  "apps": {
+    "papers": { "name": "Talking Papers", "url": "papers.tooling.com.ng", "pill": "#a8841c", "bar": "#f4efe4", "from": -60 }
+  },
+  "scenes": [
+    { "clip": "tp-search", "app": "papers", "duration": 12.6, "caption": "Search the archive by meaning",
+      "covers": [],
+      "moves": [
+        { "at": 0.3, "scale": 1.6, "x": 800, "y": 340, "over": 0.8 },
+        { "at": 4.2, "scale": 1, "over": 0.7 }
+      ] },
+    { "clip": "tp-read", "app": "papers", "duration": 28.25, "caption": "Ask about a page and see the answer on it",
+      "covers": [],
+      "moves": [] }
+  ]
+}
